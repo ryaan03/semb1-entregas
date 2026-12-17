@@ -1,0 +1,11 @@
+# O clone do repositório da disciplina não é seu
+ufu-semb1-src/
+
+# Arquivos gerados pela compilação
+*.o
+*.i
+*.s
+*.elf
+*.bin
+*.map
+build/
