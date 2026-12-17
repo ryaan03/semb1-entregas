@@ -9,3 +9,19 @@ ufu-semb1-src/
 *.bin
 *.map
 build/
+
+# Executaveis nativos (lab-02)
+program
+program-static
+local
+static
+noinc
+nostd
+no-crt
+cosine
+gb5
+ret42
+decl
+
+# Arquivos de metadados do Windows
+*:Zone.Identifier
